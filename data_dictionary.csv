@@ -1,0 +1,12 @@
+column,data_type,description,validation_rule
+transaction_id,string,Unique transaction identifier,Required; unique
+customer_id,string,Pseudonymous customer identifier,Required for customer-level analysis
+age,integer,Age in years,Illustrative accepted range 13-100
+gender,category,Self-reported gender category,Female/Male/Other/Unknown
+skin_type,category,Self-reported skin type,Oily/Dry/Combination/Normal/Unknown
+product_category,category,Product group,Serum/Moisturizer/Cleanser/Sunscreen/Unknown
+product_rating,float,Customer rating,1 to 5
+price_inr,float,Price in Indian rupees,Positive; validate against source-specific limits
+skin_concern,category,Customer-stated concern,Controlled labels; Unknown allowed
+purchase_date,date,Purchase date,ISO YYYY-MM-DD
+city,category,City,"Trimmed, title case"

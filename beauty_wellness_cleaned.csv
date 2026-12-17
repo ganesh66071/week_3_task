@@ -1,0 +1,29 @@
+transaction_id,customer_id,age,gender,skin_type,product_category,product_rating,price_inr,skin_concern,purchase_date,city,price_outlier_flag
+TXN1001,C001,24,Female,Oily,Serum,4.5,799.0,Acne,2026-01-03,Chennai,False
+TXN1002,C002,31,Male,Dry,Moisturizer,4.0,599.0,Dryness,2026-01-03,Chennai,False
+TXN1003,C003,32,Female,Combination,Cleanser,5.0,349.0,Acne,2026-01-05,Bengaluru,False
+TXN1004,C004,42,Female,Normal,Sunscreen,3.5,499.0,Pigmentation,2026-01-06,Hyderabad,False
+TXN1005,C005,29,Male,Oily,Serum,4.2,899.0,Acne,2026-01-07,Mumbai,False
+TXN1006,C006,32,Female,Dry,Moisturizer,4.2,699.0,Sensitivity,2026-01-08,Delhi,False
+TXN1007,C007,35,Other,Combination,Cleanser,4.1,299.0,Blackheads,2026-01-09,Chennai,False
+TXN1008,C008,27,Female,Oily,Sunscreen,4.8,449.0,Sun Damage,2026-01-10,Pune,False
+TXN1009,C009,22,Male,Normal,Serum,3.9,999.0,Acne,2026-01-11,Chennai,False
+TXN1010,C010,38,Female,Dry,Moisturizer,4.4,1299.0,Dryness,2026-01-12,Kolkata,False
+TXN1011,C011,33,Female,Combination,Cleanser,4.0,399.0,Uneven Tone,2026-01-13,Bengaluru,False
+TXN1012,C012,26,Male,Oily,Serum,4.7,624.0,Acne,2026-01-14,Delhi,False
+TXN1015,C015,28,Male,Combination,Cleanser,4.2,329.0,Blackheads,2026-01-16,Hyderabad,False
+TXN1016,C016,19,Female,Oily,Serum,4.9,999.0,Acne,2026-01-17,Chennai,False
+TXN1017,C017,52,Female,Normal,Sunscreen,3.7,599.0,Sun Damage,2026-01-18,Pune,False
+TXN1018,C018,41,Male,Dry,Moisturizer,4.1,799.0,Dryness,2026-01-19,Delhi,False
+TXN1019,C019,36,Female,Combination,Serum,4.6,624.0,Pigmentation,2026-01-20,Bengaluru,False
+TXN1020,C020,25,Female,Oily,Cleanser,4.0,299.0,Acne,2026-01-21,Chennai,False
+TXN1021,C021,32,Unknown,Unknown,Sunscreen,4.2,499.0,Unknown,2026-01-22,Mumbai,False
+TXN1022,C022,63,Male,Normal,Moisturizer,3.6,899.0,Mature Skin,2026-01-23,Kolkata,False
+TXN1023,C023,17,Female,Oily,Serum,4.2,799.0,Acne,2026-01-24,Chennai,False
+TXN1024,C024,34,Male,Combination,Cleanser,4.4,349.0,Blackheads,2026-01-25,Pune,False
+TXN1025,C025,39,Female,Dry,Moisturizer,4.1,699.0,Dryness,2026-01-26,Delhi,False
+TXN1026,C026,29,Female,Oily,Serum,4.2,899.0,Acne,2026-01-27,Chennai,False
+TXN1027,C027,32,Male,Combination,Cleanser,3.9,329.0,Blackheads,2026-01-28,Hyderabad,False
+TXN1028,C028,47,Female,Normal,Sunscreen,4.5,549.0,Sun Damage,2026-01-29,Mumbai,False
+TXN1029,C029,26,Female,Dry,Moisturizer,4.3,649.0,Dryness,2026-01-30,Bengaluru,False
+TXN1030,C030,40,Male,Oily,Serum,4.0,799.0,Acne,2026-01-31,Chennai,False
